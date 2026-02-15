@@ -1,0 +1,53 @@
+{
+  "storeName": "ICON CODE STORE",
+  "logo": "shopping-bag",
+  "currency": "EGP",
+  "language": "ar",
+  "primaryColor": "#6366f1",
+  "secondaryColor": "#8b5cf6",
+  "accentColor": "#ec4899",
+  "bgColor": "#0a0a1a",
+  "lightingIntensity": 0.4,
+  "layout": "default",
+  "trustBadge": null,
+  "categories": [
+    { "name": "الرئيسية", "icon": "🏠" }
+  ],
+  "products": [],
+  "hiddenProducts": [],
+  "links": {
+    "order1": { "label": "اطلب 1", "url": "https://wa.me/201094555299" },
+    "order2": { "label": "اطلب 2", "url": "https://wa.me/20110293350" },
+    "order3": { "label": "اطلب 3", "url": "" },
+    "order4": { "label": "اطلب 4", "url": "" },
+    "contact1": { "label": "تواصل معنا", "url": "https://wa.me/201094555299" },
+    "contact2": { "label": "تواصل معنا 2", "url": "https://wa.me/20110293350" },
+    "location": ""
+  },
+  "buttonVisibility": {
+    "call": true,
+    "whatsapp": true,
+    "location": false
+  },
+  "texts": {
+    "ourProducts": "منتجاتنا",
+    "controlPanel": "لوحة التحكم",
+    "searchPlaceholder": "ابحث عن منتج...",
+    "orderNow": "اطلب الآن",
+    "contactUs": "تواصل معنا",
+    "noProducts": "لا توجد منتجات"
+  },
+  "passwords": {
+    "controlPanel": "20042007",
+    "security": "yf123456//"
+  },
+  "companyInfo": {
+    "name": "ICON CODE - Software Company",
+    "description": "شركة متخصصة في إنشاء وتطوير المواقع الإلكترونية والمتاجر والأنظمة | مونتاج الفيديو | تصميم اللوجوهات | التصميم الهندسي 3D | التسويق عبر جميع المنصات وإعلانات جوجل | التصميم الجرافيكي",
+    "slogan": "الرقم واحد في مجال البرمجة والذكاء الاصطناعي",
+    "founders": [
+      { "name": "يوسف محمد", "role": "مهندس برمجيات", "phone": "01094555299", "whatsapp": "https://wa.me/201094555299" },
+      { "name": "عمر محمد", "role": "مؤسس البرمجيات", "phone": "01102293350", "whatsapp": "https://wa.me/20110293350" }
+    ]
+  }
+}
